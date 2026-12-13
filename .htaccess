@@ -1,0 +1,7 @@
+# Do not list folder contents in the browser
+Options -Indexes
+
+# Block direct download of the SQL file, lock file, notes and logs
+<FilesMatch "\.(sql|lock|md|log|ini)$">
+    Require all denied
+</FilesMatch>
