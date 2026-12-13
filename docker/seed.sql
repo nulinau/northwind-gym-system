@@ -1,0 +1,43 @@
+INSERT IGNORE INTO `membership_plans` (`id`, `plan_name`, `description`, `duration_days`, `price`, `status`, `created_at`, `updated_at`) VALUES
+(44, 'Student Monthly', 'Unlimited gym access and group class bookings for students aged 18 and above. A valid student ID must be shown at the front desk when you sign up and renew.', 30, 99.00, 'active', '2026-12-04 05:27:03', '2026-12-04 05:27:03'),
+(45, 'Frost Monthly', 'Unlimited gym access during opening hours and booking for all group classes. No long-term commitment. Renew at the front desk when your month ends.', 30, 150.00, 'active', '2026-12-04 05:27:26', '2026-12-04 05:27:26'),
+(46, 'Glacier Quarterly', 'Pay RM 399 once for 3 months of unlimited gym access and group class bookings, which saves you RM 51 compared with paying monthly. Payment is made in full at the front desk and is non-refundable.', 90, 399.00, 'active', '2026-12-04 05:29:23', '2026-12-04 05:29:23'),
+(47, 'Polar Annual', 'Pay RM 1,399 once for a full year of unlimited gym access and group class bookings, which saves you RM 401 compared with paying monthly. Includes a free fitness assessment with a trainer when you join. Payment is made in full at the front desk and is non-refundable.', 365, 1399.00, 'active', '2026-12-04 05:30:07', '2026-12-04 05:30:07');
+
+INSERT IGNORE INTO `trainers` (`id`, `full_name`, `email`, `phone`, `specialization`, `bio`, `photo`, `status`, `created_at`, `updated_at`) VALUES
+(65, 'Freddie Roach', 'FreddieRoach@gmail.com', '0111111121', 'Cardio,Boxing', 'Freddie coaches old-school boxing and conditioning: heavy bag work, roadwork, skipping rope and a lot of heart. He believes it\'s not about how hard you hit, it\'s about how much you can take and keep moving forward. Patient, humble and always in your corner.', 'a3487eb782bf1661453949e4ba4286d6.webp', 'active', '2026-12-03 02:47:42', '2026-12-10 01:25:02'),
+(66, 'Jason Duval', 'jason.duval@northwindgym.local', '0121118212', 'Strength & Conditioning', 'Jason who coaches functional strength and conditioning. Tough, focused and all about teamwork. You\'ll train hard, but you\'ll never train alone.', 'e0bb06da7c260ad4ad4a874a1656d67b.jpg', 'active', '2026-12-04 05:37:28', '2026-12-10 01:24:03'),
+(67, 'Hong Woo-jin', 'hong.woojin@northwindgym.local', '0189234567', 'Boxing', 'Former Marine and competitive boxer, Woo-jin brings big energy and an even bigger smile to every session. He teaches fast hands, sharp footwork and solid conditioning, and he never lets anyone train alone. he believes the best partner in the ring is the one who has your back outside it.', '64902530137dcbb8da3a91cafa6f6152.jpg', 'active', '2026-12-04 05:45:09', '2026-12-10 01:24:33'),
+(68, 'Tomoa Narasaki', 'TomoaNarasaki@northwindgym.local', '0191234567', 'Agility & Endurance', 'Tomoa coaches agility, endurance and full-body strength, so members can move fast, climb confidently and keep going when it gets tough. His sessions are challenging and full of variety, with no two workouts the same.', '0e5491b5842795bd9ef914b1018f9af7.jpg', 'active', '2026-12-04 05:51:19', '2026-12-10 01:23:06'),
+(69, 'Sally', 'Sally@northwindgym.local', '0102345678', 'Yoga & Flexibility', 'She teaches yoga as a flowing, dance-like practice that connects breath, balance and movement. Her classes are graceful but challenging, and she believes true strength comes from control, not force.', '62c07bf53ee90519b2a4a6d2db7cc867.jpg', 'active', '2026-12-04 05:57:16', '2026-12-10 01:23:30'),
+(70, 'Kosuke Kitajima', 'Kosuke.Kitajima@northwindgym.local', '0113456789', 'Competitive Swimming', 'He\'s driven, passionate and pushes every swimmer to beat their personal best, but he never forgets that swimming is better with a team behind you.', 'ec15af48b9b3f57026490bf9e0d8e2d6.jpg', 'active', '2026-12-04 06:10:37', '2026-12-10 01:25:31');
+
+INSERT IGNORE INTO `fitness_classes` (`id`, `class_name`, `description`, `default_capacity`, `duration_minutes`, `status`, `created_at`, `updated_at`) VALUES
+(2, 'Morning Yoga', 'test', 20, 60, 'inactive', '2026-11-21 17:05:21', '2026-12-04 05:52:23'),
+(85, 'Underdog Boxing', 'Early mornings, heavy bags and hard rounds. This class trains you like a fighter: punches, footwork, conditioning and a whole lot of heart. You don\'t gotta be a champ to start, but you\'ll feel like one when you finish.', 20, 120, 'active', '2026-12-04 05:25:03', '2026-12-04 05:25:03'),
+(86, 'Full Body Workout', 'A military-style group workout with circuits, sprints, bodyweight drills and team challenges. Builds strength, stamina and mental toughness. All fitness levels welcome; just be ready to sweat.', 20, 60, 'active', '2026-12-04 05:38:40', '2026-12-10 04:18:40'),
+(87, 'Partner Boxing', 'Train in pairs with pad work, combo drills and conditioning rounds. Learn real boxing technique while pushing each other to go one more round. Beginners welcome, and no sparring.', 20, 60, 'active', '2026-12-04 05:46:12', '2026-12-10 04:18:47'),
+(88, 'Rock Climbing Basics', 'Learn to climb on our indoor climbing wall with grip technique, footwork, route reading and safe falling. Builds grip strength, core stability and confidence. All equipment and harnesses provided, and beginners are welcome.', 10, 60, 'active', '2026-12-04 05:52:16', '2026-12-04 05:52:16'),
+(89, 'Flow Yoga', 'A flowing yoga class that links breath and movement, inspired by dance. Improves flexibility, balance and core control while helping you relax and recover. Mats provided, all levels welcome.', 20, 60, 'active', '2026-12-04 05:57:37', '2026-12-04 05:57:37'),
+(90, 'Swim Technique & Speed', 'Improve your freestyle and butterfly with stroke drills, breathing technique, turns and timed sprint sets. Builds speed, endurance and confidence in the water. Suitable for swimmers who can already swim at least one length of the pool.', 12, 60, 'active', '2026-12-04 06:11:12', '2026-12-04 06:11:12'),
+(91, 'Zumba', NULL, 20, 60, 'active', '2026-12-11 08:17:51', '2026-12-11 08:17:51');
+
+INSERT IGNORE INTO `class_schedules` (`id`, `class_id`, `trainer_id`, `schedule_date`, `start_time`, `end_time`, `room`, `capacity`, `status`, `created_at`, `updated_at`) VALUES
+(201, 85, 65, '2026-12-11', '19:30:00', '21:30:00', 'Studio C', 20, 'scheduled', '2026-12-04 05:31:21', '2026-12-10 04:36:33'),
+(202, 89, 69, '2026-12-11', '18:00:00', '19:00:00', 'Studio B', 20, 'scheduled', '2026-12-04 05:58:37', '2026-12-10 04:36:41'),
+(203, 86, 66, '2026-12-14', '14:00:00', '15:00:00', 'Gym A', 15, 'scheduled', '2026-12-04 06:01:29', '2026-12-10 04:34:31'),
+(204, 88, 68, '2026-12-11', '18:00:00', '19:00:00', 'Studio R', 10, 'scheduled', '2026-12-04 06:03:00', '2026-12-10 04:36:53'),
+(205, 85, 67, '2026-12-28', '14:00:00', '16:00:00', 'Studio D', 20, 'scheduled', '2026-12-04 06:03:49', '2026-12-04 06:03:49'),
+(206, 90, 70, '2026-12-11', '18:00:00', '19:00:00', 'Swimming Pool', 12, 'scheduled', '2026-12-04 06:11:46', '2026-12-10 04:37:03'),
+(207, 91, 67, '2026-12-17', '19:00:00', '20:00:00', 'Studio Z', 20, 'scheduled', '2026-12-11 08:19:22', '2026-12-11 08:19:22');
+
+INSERT IGNORE INTO `equipment` (`id`, `equipment_code`, `equipment_name`, `category`, `location`, `purchase_date`, `status`, `last_maintenance_date`, `next_maintenance_date`, `created_at`, `updated_at`) VALUES
+(21, 'EQ-0021', 'tyson', 'Strength', '11', '2026-11-04', 'retired', NULL, '2026-11-23', '2026-11-22 12:24:22', '2026-11-22 12:25:31'),
+(23, 'EQ-0023', 'Exercise Bike', 'Cardio', NULL, '2026-11-26', 'under_maintenance', '2026-11-26', '2027-01-09', '2026-11-26 01:44:26', '2026-11-26 01:45:56'),
+(56, 'EQ-0056', 'Air Bike', 'Cardio', 'Studio A', '2026-12-02', 'under_maintenance', NULL, '2026-12-18', '2026-12-04 06:04:32', '2026-12-04 06:04:32'),
+(57, 'EQ-0057', 'Leg Curl Machine', 'Strength', 'Studio A', '2026-11-29', 'operational', NULL, '2026-12-15', '2026-12-04 06:04:58', '2026-12-04 06:04:58'),
+(58, 'EQ-0058', 'Treadmill Life Fitness T5', 'Cardio', 'Cardio Zone', '2024-03-15', 'operational', '2026-09-09', '2027-03-10', '2024-03-15 02:00:00', '2026-12-10 04:25:45'),
+(59, 'EQ-0059', 'Rowing Machine Concept2 Model D', 'Cardio', 'Cardio Zone', '2025-01-20', 'operational', '2026-06-15', '2026-12-14', '2025-01-20 02:00:00', '2026-12-10 04:25:45'),
+(60, 'EQ-0060', 'Spin Bike Keiser M3i', 'Cardio', 'Studio A', '2023-08-05', 'out_of_order', '2026-12-08', '2026-12-17', '2023-08-05 02:00:00', '2026-12-10 04:25:45'),
+(61, 'EQ-0061', 'Cable Machine Matrix Versa', 'Strength', 'Strength Zone', '2024-06-10', 'operational', '2026-12-11', '2026-12-12', '2024-06-10 02:00:00', '2026-12-11 08:25:54'),
+(62, 'EQ-0062', 'Smith Machine Hammer Strength', 'Strength', 'Free Weights Area', '2022-11-02', 'operational', '2026-12-11', NULL, '2022-11-02 02:00:00', '2026-12-11 08:24:50');
